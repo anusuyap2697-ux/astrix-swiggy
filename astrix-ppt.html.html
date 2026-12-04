@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TEAM ASTRIX - PPT</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Poppins',Arial;background:#111}
+.slide{display:none;min-height:100vh;padding:28px 22px;color:#fff;flex-direction:column;justify-content:center}
+.slide.active{display:flex}
+h1{font-size:42px;line-height:1.1;margin:0}h2{font-size:32px;margin:0 0 14px}
+p,li{font-size:17px;line-height:1.6}ul{padding-left:20px}
+.card{background:rgba(255,255,255,.15);padding:16px;border-radius:16px;margin:10px 0}
+.btn{position:fixed;bottom:16px;right:16px;background:#fff;color:#000;border:0;padding:12px 20px;border-radius:30px;font-weight:800;font-size:16px}
+.btn2{position:fixed;bottom:16px;left:16px;background:#000;color:#fff;border:0;padding:12px 20px;border-radius:30px;font-weight:800;font-size:16px}
+.tag{background:#fff;color:#FC8019;padding:4px 12px;border-radius:20px;font-size:12px;font-weight:800}
+.small{font-size:13px;opacity:.9}
+.member{background:#fff;color:#111;padding:10px 14px;border-radius:12px;margin:6px 0;font-weight:700}
+</style></head>
+<body>
+<div class="slide active" style="background:linear-gradient(135deg,#FC8019,#FF3D00);text-align:center;align-items:center">
+<span class="tag">SWIGGY CAMPUS SQUAD 2030 • HACKATHON</span>
+<h1 style="margin-top:16px">⭐ TEAM<br>ASTRIX</h1>
+<p style="font-size:22px;font-weight:700">One Squad. One Cart.<br>One Delivery.</p>
+<div class="card" style="width:100%">🍔 Swiggy Campus Squad 2030<br>📍 VSB College, Karur</div>
+<div style="width:100%;text-align:left"><div class="member">👩‍🎓 ANUSUYA P</div><div class="member">👩‍🎓 KANISHKA MR</div><div class="member">👩‍🎓 BHAGAVATHI T</div></div>
+<p class="small">Press NEXT →</p></div>
+<div class="slide" style="background:linear-gradient(135deg,#111,#333)">
+<span class="tag">01 • PROBLEM</span><h2 style="margin-top:12px">4 Students =<br>4 Orders = 4 Fees 😩</h2>
+<div class="card">❌ 4 delivery fees = <b>₹160 wasted</b><br>❌ 4 bikes = Traffic + CO2<br>❌ Waiting alone at gate at night = Unsafe<br>❌ ₹2000 / month wasted on delivery</div>
+<p><b>Hostel students order same food,<br>at same time, from same restaurant.</b><br>But Swiggy treats them as strangers.</p></div>
+<div class="slide" style="background:linear-gradient(135deg,#7C4DFF,#00E5FF)">
+<span class="tag" style="color:#7C4DFF">02 • SOLUTION</span><h2 style="margin-top:12px">Campus Squad ✅</h2>
+<div class="card">🤖 <b>AI Squad Matcher</b> - Finds nearby students<br>🗳️ <b>Squad Poll</b> - Vote Biryani / Pizza<br>🔗 <b>Squad Link</b> - ?squad=VSB-B2-ASTRIX<br>🛒 <b>Shared Cart</b> - One Cart for all<br>💸 <b>Split Bill</b> - Real UPI, Pay Your Share<br>🔐 <b>Smart Locker</b> - OTP Pickup at Main Gate</div>
+<p><b>Result:</b> 1 Delivery, 1 Fee, Shared by 4.</p></div>
+<div class="slide" style="background:#FFF7F2;color:#222">
+<span class="tag">03 • FUTURE TECH + BUSINESS</span><h2 style="margin-top:12px;color:#FC8019">Future Ready 🔮</h2>
+<div class="card" style="background:#FFE0CC;color:#111">🎙️ <b>Voice Order</b> - "Add Biryani"<br>🥽 <b>AR Menu</b> - See Biryani on Table<br>🛸 <b>Drone</b> - 8 mins • 🤖 <b>Robot</b> - Hostel Gate<br>🌱 <b>Green Score 92</b> - Saved 2.1kg CO2</div>
+<div class="card" style="background:#E8F5E9;color:#111"><b>📈 Business Impact</b><br>AOV ₹220 → <b>₹679 (3x)</b><br>Delivery Cost <b>-60%</b><br>500+ Campuses in TN Ready</div></div>
+<div class="slide" style="background:linear-gradient(135deg,#111,#333);text-align:center;align-items:center">
+<span class="tag">04 • THANK YOU</span><h1 style="margin-top:14px">⭐ TEAM<br>ASTRIX</h1>
+<p style="font-size:20px">One Squad. One Cart.<br>One Delivery.</p>
+<div class="card" style="width:100%">👩‍🎓 <b>ANUSUYA P</b><br>👩‍🎓 <b>KANISHKA MR</b><br>👩‍🎓 <b>BHAGAVATHI T</b><br><br>📍 VSB College, Karur<br>🔗 anusuyap2697-ux.github.io/astrix-swiggy</div>
+<h2>Thank You! Questions? 🙏</h2></div>
+<button class="btn2" onclick="prev()">← Back</button><button class="btn" onclick="next()">Next →</button>
+<script>
+let slides=document.querySelectorAll('.slide');let i=0;
+function show(n){slides.forEach(s=>s.classList.remove('active'));slides[n].classList.add('active')}
+function next(){i=(i+1)%slides.length;show(i)}
+function prev(){i=(i-1+slides.length)%slides.length;show(i)}
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')next();if(e.key==='ArrowLeft')prev()});
+</script></body></html>
